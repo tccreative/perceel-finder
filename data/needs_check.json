@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-23",
- "todo": 808,
+ "generated": "2026-11-26",
+ "todo": 810,
  "tiers": {
   "1": 9,
   "2": 90,
   "3": 76,
-  "4": 633
+  "4": 635
  },
  "items": [
   {
@@ -73,20 +73,20 @@
    "maps_url": "https://www.google.com/maps/search/?api=1&query=Eigendomskavels+Kwatta+Suriname"
   },
   {
-   "key": "ruby-sarahweg||",
+   "key": "bouwrijpe te vredenburg||",
    "tier": 1,
-   "street": "Ruby-Sarahweg Welgedacht C",
+   "street": "Bouwrijpe kavel te Vredenburg",
    "resort": "",
    "district": "",
-   "size_m2": 360.0,
+   "size_m2": 524.0,
    "price": null,
-   "url": "https://karimainvest.com/properties/ruby-sarahweg-welgedacht-c/",
+   "url": "https://karimainvest.com/properties/bouwrijpe-kavel-te-vredenburg/",
    "agent": "Karima Invest N.V.",
    "guess_quality": "none",
    "guess_lat": null,
    "guess_lon": null,
    "guess_match": null,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Ruby-Sarahweg+Welgedacht+C+Suriname"
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Bouwrijpe+kavel+te+Vredenburg+Suriname"
   },
   {
    "key": "te nieuwe grond||",
@@ -105,20 +105,20 @@
    "maps_url": "https://www.google.com/maps/search/?api=1&query=Ruim+Perceel+te+Nieuwe+Grond+Suriname"
   },
   {
-   "key": "eigendoms par'bo noord||",
+   "key": "ruby-sarahweg||",
    "tier": 1,
-   "street": "Eigendoms Kavels Par’bo Noord",
+   "street": "Ruby-Sarahweg Welgedacht C",
    "resort": "",
    "district": "",
-   "size_m2": 450.0,
+   "size_m2": 360.0,
    "price": null,
-   "url": "https://karimainvest.com/properties/eigendoms-kavels-parbo-noord/",
+   "url": "https://karimainvest.com/properties/ruby-sarahweg-welgedacht-c/",
    "agent": "Karima Invest N.V.",
    "guess_quality": "none",
    "guess_lat": null,
    "guess_lon": null,
    "guess_match": null,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Eigendoms+Kavels+Par’bo+Noord+Suriname"
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Ruby-Sarahweg+Welgedacht+C+Suriname"
   },
   {
    "key": "eigendoms welgedacht a||",
@@ -137,20 +137,20 @@
    "maps_url": "https://www.google.com/maps/search/?api=1&query=Eigendoms+Kavels+Welgedacht+A+Suriname"
   },
   {
-   "key": "bouwrijpe te vredenburg||",
+   "key": "eigendoms par'bo noord||",
    "tier": 1,
-   "street": "Bouwrijpe kavel te Vredenburg",
+   "street": "Eigendoms Kavels Par’bo Noord",
    "resort": "",
    "district": "",
-   "size_m2": 524.0,
+   "size_m2": 450.0,
    "price": null,
-   "url": "https://karimainvest.com/properties/bouwrijpe-kavel-te-vredenburg/",
+   "url": "https://karimainvest.com/properties/eigendoms-kavels-parbo-noord/",
    "agent": "Karima Invest N.V.",
    "guess_quality": "none",
    "guess_lat": null,
    "guess_lon": null,
    "guess_match": null,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Bouwrijpe+kavel+te+Vredenburg+Suriname"
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Eigendoms+Kavels+Par’bo+Noord+Suriname"
   },
   {
    "key": "ephraimzegenweg|koewarasan|wanica",
@@ -2383,7 +2383,7 @@
    "resort": "Mariënburg",
    "district": "Commewijne",
    "size_m2": 4803.0,
-   "price": 70000.0,
+   "price": 75000.0,
    "url": "https://www.remyvastgoed.com/38047",
    "agent": "Remy Vastgoed",
    "guess_quality": "area",
@@ -3111,22 +3111,6 @@
    "guess_lon": -55.297074,
    "guess_match": "RICHARD VAN GEENEWEG, SARAMACCA POLDER",
    "maps_url": "https://www.google.com/maps/search/?api=1&query=Richard+van+Geeneweg+Wanica+/+Garnizoenspad+Wanica+Suriname"
-  },
-  {
-   "key": "rietorchiweg|wanica / boxel|wanica",
-   "tier": 4,
-   "street": "Waterbies hoek Rietorchiweg",
-   "resort": "Wanica / Boxel",
-   "district": "Wanica",
-   "size_m2": 587.0,
-   "price": 45000.0,
-   "url": "https://osonangadjari.com/properties/boxel-2/",
-   "agent": "Oso Nanga Djari",
-   "guess_quality": "street",
-   "guess_lat": 5.752509,
-   "guess_lon": -55.133513,
-   "guess_match": "RIETORCHIWEG, HOUTTUIN",
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Waterbies+hoek+Rietorchiweg+Wanica+/+Boxel+Wanica+Suriname"
   },
   {
    "key": "paraweg|wanica / boxel|wanica",
@@ -4295,6 +4279,22 @@
    "guess_lon": -55.231655,
    "guess_match": "KANAALWEG, SARAMACCA POLDER",
    "maps_url": "https://www.google.com/maps/search/?api=1&query=Tout+Lui+Faut+kanaalweg+Tout+Lui+Faut+Wanica+Suriname"
+  },
+  {
+   "key": "highway|boxel|wanica",
+   "tier": 4,
+   "street": "Highway",
+   "resort": "Boxel",
+   "district": "Wanica",
+   "size_m2": 10135.0,
+   "price": 1700000.0,
+   "url": "https://www.remyvastgoed.com/126784",
+   "agent": "Remy Vastgoed",
+   "guess_quality": "street",
+   "guess_lat": 5.7393771,
+   "guess_lon": -55.138237,
+   "guess_match": "Martin Luther Kingweg, Houttuin, Wanica, Suriname",
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Highway+Boxel+Wanica+Suriname"
   },
   {
    "key": "mandolinestraat|welgelegen|paramaribo",
@@ -8377,22 +8377,6 @@
    "maps_url": "https://www.google.com/maps/search/?api=1&query=Niranaweg+Charlesburg+Paramaribo+Suriname"
   },
   {
-   "key": "highway|boxel|wanica",
-   "tier": 4,
-   "street": "Highway",
-   "resort": "Boxel",
-   "district": "Wanica",
-   "size_m2": 3995.0,
-   "price": 148000.0,
-   "url": "https://www.remyvastgoed.com/76179",
-   "agent": "Remy Vastgoed",
-   "guess_quality": "street",
-   "guess_lat": 5.7393771,
-   "guess_lon": -55.138237,
-   "guess_match": "Martin Luther Kingweg, Houttuin, Wanica, Suriname",
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Highway+Boxel+Wanica+Suriname"
-  },
-  {
    "key": "christinaweg|de nieuwe grond|wanica",
    "tier": 4,
    "street": "Helena Christinaweg",
@@ -8791,6 +8775,22 @@
    "guess_lon": -55.12439,
    "guess_match": "KRAKOENSTRAAT, BLAUWGROND",
    "maps_url": "https://www.google.com/maps/search/?api=1&query=Krakoenstraat+Morgenstond+Paramaribo+Suriname"
+  },
+  {
+   "key": "bakboordlaan|kwatta|paramaribo",
+   "tier": 4,
+   "street": "Jan Bakboordlaan 2",
+   "resort": "Kwatta",
+   "district": "Paramaribo",
+   "size_m2": 454.0,
+   "price": 49500.0,
+   "url": "https://www.surgoed.com/vastgoedaanbod/kopen/percelen/jan-bakboordlaan-2/",
+   "agent": "Surgoed Makelaardij NV",
+   "guess_quality": "street",
+   "guess_lat": 5.844244,
+   "guess_lon": -55.200523,
+   "guess_match": "BAKBOORDLAAN, WEG NAAR ZEE",
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Jan+Bakboordlaan+2+Kwatta+Paramaribo+Suriname"
   },
   {
    "key": "nieuwzorgweg|pontbuiten|paramaribo",
@@ -10503,6 +10503,38 @@
    "guess_lon": -55.1104298025167,
    "guess_match": "MORGENSTONDLAAN, BLAUWGROND",
    "maps_url": "https://www.google.com/maps/search/?api=1&query=Morgenstond+Morgenstond+Suriname"
+  },
+  {
+   "key": "timorweg|jagtlust|commewijne",
+   "tier": 4,
+   "street": "Timorweg",
+   "resort": "Jagtlust",
+   "district": "Commewijne",
+   "size_m2": 351.0,
+   "price": 22000.0,
+   "url": "https://www.remyvastgoed.com/126919",
+   "agent": "Remy Vastgoed",
+   "guess_quality": "street",
+   "guess_lat": 5.802683,
+   "guess_lon": -55.113592,
+   "guess_match": "TIMORWEG, MEERZORG",
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Timorweg+Jagtlust+Commewijne+Suriname"
+  },
+  {
+   "key": "highway|noord|para",
+   "tier": 4,
+   "street": "Highway",
+   "resort": "Noord",
+   "district": "Para",
+   "size_m2": 92172.0,
+   "price": 1500000.0,
+   "url": "https://www.remyvastgoed.com/126841",
+   "agent": "Remy Vastgoed",
+   "guess_quality": "street",
+   "guess_lat": 5.48092533785065,
+   "guess_lon": -55.1856841694393,
+   "guess_match": "DESIRE DELANO BOUTERSE HIGHWAY, ZUID",
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Highway+Noord+Para+Suriname"
   },
   {
    "key": "waterland|oost|para",
@@ -12825,22 +12857,6 @@
    "maps_url": "https://www.google.com/maps/search/?api=1&query=Te+koop+Eigendom+perceel+te+Zuster+Jensenweg!+Meerzorg+Suriname"
   },
   {
-   "key": "vredenburg||",
-   "tier": 4,
-   "street": "Kavels Vredenburg",
-   "resort": "",
-   "district": "",
-   "size_m2": 860.0,
-   "price": null,
-   "url": "https://karimainvest.com/properties/kavels-vredenburg/",
-   "agent": "Karima Invest N.V.",
-   "guess_quality": "street",
-   "guess_lat": 5.72092990765864,
-   "guess_lon": -55.156888052894,
-   "guess_match": "VREDENBURG SERIE A, HOUTTUIN",
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Kavels+Vredenburg+Suriname"
-  },
-  {
    "key": "braamshoopweg||",
    "tier": 4,
    "street": "Kavels Braamshoopweg Fase 2",
@@ -12855,6 +12871,22 @@
    "guess_lon": -55.246261,
    "guess_match": "BRAAMSHOOPWEG, LELYDORP",
    "maps_url": "https://www.google.com/maps/search/?api=1&query=Kavels+Braamshoopweg+Fase+2+Suriname"
+  },
+  {
+   "key": "vredenburg||",
+   "tier": 4,
+   "street": "Kavels Vredenburg",
+   "resort": "",
+   "district": "",
+   "size_m2": 860.0,
+   "price": null,
+   "url": "https://karimainvest.com/properties/kavels-vredenburg/",
+   "agent": "Karima Invest N.V.",
+   "guess_quality": "street",
+   "guess_lat": 5.72092990765864,
+   "guess_lon": -55.156888052894,
+   "guess_match": "VREDENBURG SERIE A, HOUTTUIN",
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Kavels+Vredenburg+Suriname"
   },
   {
    "key": "noordpoolweg||",
