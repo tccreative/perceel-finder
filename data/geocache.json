@@ -10052,5 +10052,12 @@
  "Surivillage 4 – pc, Morgenstond, Paramaribo, Suriname": null,
  "Surivillage 4 – pc, Paramaribo, Suriname": null,
  "Surivillage 4 – pc, Suriname": null,
- "strpln|highway|noord": null
+ "strpln|highway|noord": null,
+ "strpln|paramaribo noord|": null,
+ "Paramaribo Noord, Paramaribo, Suriname": {
+  "lat": 5.8579108,
+  "lon": -55.116519,
+  "display_name": "Morgenstond, Suriname, Noord, Blauwgrond, Paramaribo, Suriname",
+  "type": "residential"
+ }
 }
