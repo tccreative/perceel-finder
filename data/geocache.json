@@ -10059,5 +10059,13 @@
   "lon": -55.116519,
   "display_name": "Morgenstond, Suriname, Noord, Blauwgrond, Paramaribo, Suriname",
   "type": "residential"
+ },
+ "strpln|hoofdweg marienburg pc|marienburg": null,
+ "strpln|hoofdweg marienburg pc|": null,
+ "Hoofdweg Marienburg PC, Marienburg, Commewijne, Suriname": {
+  "lat": 5.876929,
+  "lon": -55.0466525,
+  "display_name": "Hoofdweg Mariënburg, Mariënburg, Nieuw Amsterdam, Commewijne, Suriname",
+  "type": "residential"
  }
 }
