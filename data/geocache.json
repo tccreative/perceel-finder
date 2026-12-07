@@ -10067,5 +10067,16 @@
   "lon": -55.0466525,
   "display_name": "Hoofdweg Mariënburg, Mariënburg, Nieuw Amsterdam, Commewijne, Suriname",
   "type": "residential"
+ },
+ "strpln|slootwijk|tamanredjo": {
+  "lat": 5.81960394819372,
+  "lon": -54.8795947450809,
+  "match": "SLOOTWIJKWEG, TAMANREDJO"
+ },
+ "strpln|kupilaweg|boxel": null,
+ "strpln|kupilaweg|": {
+  "lat": 5.69329544072509,
+  "lon": -55.1160401489195,
+  "match": "KUPILAWEG, DOMBURG"
  }
 }
