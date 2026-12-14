@@ -10078,5 +10078,10 @@
   "lat": 5.69329544072509,
   "lon": -55.1160401489195,
   "match": "KUPILAWEG, DOMBURG"
+ },
+ "strpln|rijsdijk|noord": {
+  "lat": 5.62957279027912,
+  "lon": -55.2474749468666,
+  "match": "VERL. RIJSDIJKWEG, NOORD"
  }
 }
