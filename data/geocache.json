@@ -10083,5 +10083,21 @@
   "lat": 5.62957279027912,
   "lon": -55.2474749468666,
   "match": "VERL. RIJSDIJKWEG, NOORD"
- }
+ },
+ "strpln|nationaal pc|new nickerie": null,
+ "strpln|nationaal pc|": null,
+ "Nationaal pc, New Nickerie, Nickerie, Suriname": null,
+ "Nationaal pc, Nickerie, Suriname": {
+  "lat": 5.9401541,
+  "lon": -56.981262,
+  "display_name": "Nationaal Projekt, Nieuw Nickerie, Nickerie, Suriname",
+  "type": "neighbourhood"
+ },
+ "Nationaal pc, Suriname": {
+  "lat": 5.9401541,
+  "lon": -56.981262,
+  "display_name": "Nationaal Projekt, Nieuw Nickerie, Nickerie, Suriname",
+  "type": "neighbourhood"
+ },
+ "res|new nickerie|nickerie": null
 }
